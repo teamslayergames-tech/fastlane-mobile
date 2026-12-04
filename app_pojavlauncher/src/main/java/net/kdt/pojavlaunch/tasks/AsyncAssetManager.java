@@ -111,7 +111,7 @@ public class AsyncAssetManager {
                         File d = new File(Tools.DIR_DATA + "/plugins/" + old);
                         if (d.exists()) FileUtils.deleteDirectory(d);
                     }
-                    for (String own : new String[]{"FastLaneMobile", "BetterShiftDrop", "XPDropPlugin", "FastLaneLogin"}) {
+                    for (String own : new String[]{"FastLaneMobile", "BetterShiftDrop", "XPDropPlugin", "FastLaneLogin", "Snowfall"}) {
                         File d = new File(Tools.DIR_DATA + "/plugins/" + own);
                         if (d.exists()) FileUtils.deleteDirectory(d);
                     }
